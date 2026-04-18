@@ -1,15 +1,15 @@
-# SplitShare Privacy Policy
+# SplitKit Privacy Policy
 
 **Effective date:** 2026-04-18
 **Last updated:** 2026-04-18
 
-SplitShare is a personal expense-splitting app. This policy explains,
+SplitKit is a personal expense-splitting app. This policy explains,
 in plain language, what data the app handles, where it goes, and what
 we do (or don't do) with it.
 
 ## The short version
 
-- **We do not operate any server.** SplitShare has no backend.
+- **We do not operate any server.** SplitKit has no backend.
 - All your data (profile, friends, groups, transactions, settlements,
   receipts, activity log) is stored **only** on your device and in a
   **private GitHub repository that you create and own**.
@@ -49,7 +49,7 @@ Token. We recommend giving the token the minimum scopes the app needs
 - **No tracking.** We do not track you across apps or websites.
   App Tracking Transparency is not triggered because we track nothing.
 - **No account system run by us.** You do not create an account with
-  SplitShare. You authenticate into a GitHub repo you own.
+  SplitKit. You authenticate into a GitHub repo you own.
 - **No email list.** We have no way to email you.
 - **No data sharing with third parties.** There are no third parties.
 
@@ -66,7 +66,7 @@ Plus two optional user-initiated destinations:
 - `https://github.com/login` and `https://github.com/settings/...` —
   opens in your browser (not in-app) when you tap tutorial buttons,
   so you can create an account and token on GitHub.
-- `https://github.com/Divy2000/SplitShare_Feedback` — opens in your
+- `https://github.com/Divy2000/SplitKit_Feedback` — opens in your
   browser when you tap "Send feedback" and confirm. Only sends the
   text you typed plus the app and iOS version (see "Feedback" below).
 
@@ -76,9 +76,9 @@ If you tap **More → Help → Send feedback**:
 
 1. A sheet appears where you type a title and details.
 2. You see exactly what will be sent: your typed text plus
-   `App: SplitShare X.X (Y), iOS: X.X, Device: iPhone`.
+   `App: SplitKit X.X (Y), iOS: X.X, Device: iPhone`.
 3. Tapping the submit button opens your browser on a prefilled
-   GitHub "New Issue" page on the public `SplitShare_Feedback` repo.
+   GitHub "New Issue" page on the public `SplitKit_Feedback` repo.
 4. Nothing is sent until you press "Submit new issue" on GitHub's page.
 
 Your GitHub token, repo name, transactions, balances, and profile are
@@ -96,7 +96,7 @@ never sent to the Feedback repo.
 
 ## Children's privacy
 
-SplitShare is a utility app for personal finance splitting between
+SplitKit is a utility app for personal finance splitting between
 adults. It is not directed at children under 13. We do not knowingly
 collect any personal information from anyone of any age, because we
 do not collect personal information at all.
@@ -106,7 +106,7 @@ do not collect personal information at all.
 Because all your data lives in a GitHub repository you own, you have
 complete control:
 
-- **Access** — browse your data at `github.com/your-username/splitshare-data`.
+- **Access** — browse your data at `github.com/your-username/splitkit-data`.
 - **Export** — the app has CSV and PDF export built in (Settings →
   Export data), and you can always `git clone` your own repo.
 - **Deletion** — delete individual files via the GitHub web UI, or
@@ -126,7 +126,7 @@ in the git history of the repository you installed from.
 ## Contact
 
 Questions about this policy, or bugs to report:
-- Open an issue: <https://github.com/Divy2000/SplitShare_Feedback/issues/new>
+- Open an issue: <https://github.com/Divy2000/SplitKit_Feedback/issues/new>
 - Or use the in-app **More → Help → Send feedback** flow.
 
-SplitShare is developed by an individual and is not incorporated.
+SplitKit is developed by an individual and is not incorporated.
